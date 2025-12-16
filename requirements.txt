@@ -1,0 +1,6 @@
+streamlit
+joblib
+tensorflow
+# opencv-python
+numpy
+# keras
